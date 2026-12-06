@@ -21,12 +21,14 @@
 
 > 把一支 MAD / PV 拆到帧：**看剪辑点、看转场、看构图、看踩点**，然后记下来。
 
-## macOS 版本（第三方 fork，非官方）
+## 跨平台衍生版（第三方 fork，非官方）
 
-**主线目前只提供 Windows 版。** macOS Apple Silicon 版由
-[luoboruodai/lapian-player](https://github.com/luoboruodai/lapian-player) 维护，
-非本项目官方发布；安装包、构建说明与问题反馈请见该仓库的
-[Releases](https://github.com/luoboruodai/lapian-player/releases)。
+**主线目前只提供 Windows 版。** [luoboruodai/lapian-player](https://github.com/luoboruodai/lapian-player)
+独立维护了 Windows x64 与 macOS Apple Silicon 双平台衍生版（当前为 [v0.2.0](https://github.com/luoboruodai/lapian-player/releases/tag/v0.2.0)），
+包含工作台界面改版、I/O 入出点 MP4 片段导出与图文拉片报告（含可选 AI 起草）等功能。
+该衍生版非本项目官方发布；安装包、源码与问题反馈请见该仓库的
+[Releases](https://github.com/luoboruodai/lapian-player/releases) 与
+[Issues](https://github.com/luoboruodai/lapian-player/issues)。
 
 ## 为什么做这个
 
@@ -92,7 +94,7 @@ MAD / PV 的功力常常就在 **1–3 帧**之间：切点早一帧还是晚一
 
 > 未做代码签名，首次运行会有 SmartScreen 提示。
 
-> macOS 版由第三方 fork 维护，不在本仓库发布；见页首「macOS 版本（第三方 fork，非官方）」。
+> 跨平台衍生版（含 macOS Apple Silicon 与 Windows 0.2.0）由第三方 fork 维护，不在本仓库发布；见页首「跨平台衍生版（第三方 fork，非官方）」。
 
 ## 快速开始
 
